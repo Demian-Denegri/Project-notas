@@ -1,0 +1,14 @@
+C:\Users\demia\Desktop\Proyect-notes\NotasApp\NotasApp\bin\Debug\net10.0\NotasApp.exe
+C:\Users\demia\Desktop\Proyect-notes\NotasApp\NotasApp\bin\Debug\net10.0\NotasApp.deps.json
+C:\Users\demia\Desktop\Proyect-notes\NotasApp\NotasApp\bin\Debug\net10.0\NotasApp.runtimeconfig.json
+C:\Users\demia\Desktop\Proyect-notes\NotasApp\NotasApp\bin\Debug\net10.0\NotasApp.dll
+C:\Users\demia\Desktop\Proyect-notes\NotasApp\NotasApp\bin\Debug\net10.0\NotasApp.pdb
+C:\Users\demia\Desktop\Proyect-notes\NotasApp\NotasApp\obj\Debug\net10.0\NotasApp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\demia\Desktop\Proyect-notes\NotasApp\NotasApp\obj\Debug\net10.0\NotasApp.AssemblyInfoInputs.cache
+C:\Users\demia\Desktop\Proyect-notes\NotasApp\NotasApp\obj\Debug\net10.0\NotasApp.AssemblyInfo.cs
+C:\Users\demia\Desktop\Proyect-notes\NotasApp\NotasApp\obj\Debug\net10.0\NotasApp.csproj.CoreCompileInputs.cache
+C:\Users\demia\Desktop\Proyect-notes\NotasApp\NotasApp\obj\Debug\net10.0\NotasApp.dll
+C:\Users\demia\Desktop\Proyect-notes\NotasApp\NotasApp\obj\Debug\net10.0\refint\NotasApp.dll
+C:\Users\demia\Desktop\Proyect-notes\NotasApp\NotasApp\obj\Debug\net10.0\NotasApp.pdb
+C:\Users\demia\Desktop\Proyect-notes\NotasApp\NotasApp\obj\Debug\net10.0\NotasApp.genruntimeconfig.cache
+C:\Users\demia\Desktop\Proyect-notes\NotasApp\NotasApp\obj\Debug\net10.0\ref\NotasApp.dll
