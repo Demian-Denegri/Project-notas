@@ -1,18 +1,21 @@
 ﻿using NotasApp;
 int opcion = 9999, borrar, completar;
-DateTime FechaLimite;
+DateTime FechaLimite = DateTime.Now;
 string Titulo, Detalles;
-Prioridad Prioridad;
+Prioridad Prioridad = Prioridad.Baja;
+bool fechaValida = false, prioridadValida = false;
 
 
 GestorNotas gestor = new GestorNotas();
 do
 {
+    Console.WriteLine("----------------");
     Console.WriteLine("1. Agregar Nota");
     Console.WriteLine("2. Lista Notas");
     Console.WriteLine("3. Completar nota");
     Console.WriteLine("4. Eliminar nota");
     Console.WriteLine("0. Salir");
+    Console.WriteLine("----------------");
     opcion = Convert.ToInt16(Console.ReadLine());
 
     switch (opcion)
@@ -21,13 +24,39 @@ do
 
 
             Console.WriteLine("Ingresa la Fecha Limite para completar la tarea(dd/mm/aaaa)");
-            FechaLimite = DateTime.ParseExact(Console.ReadLine(), "dd/MM/yyyy", System.Globalization.CultureInfo.InvariantCulture);
+            fechaValida = false;
+            do
+            {
+                try
+                {
+                    FechaLimite = DateTime.ParseExact(Console.ReadLine(), "dd/MM/yyyy", System.Globalization.CultureInfo.InvariantCulture);
+                    fechaValida = true;
+                }
+                catch (Exception ex)
+                {
+                    Console.WriteLine("EL FORMATO TIENE QUE SER dd/MM/yyyy EJ: 05/09/2000");
+                }
+            }
+            while (!fechaValida);
             Console.WriteLine("Ingresa El Titulo de la tarea");
             Titulo = Console.ReadLine();
             Console.WriteLine("Ingresa El Detalle de la tarea");
             Detalles = Console.ReadLine();
+
             Console.WriteLine("Ingrese Prioridad: (Baja/Media/Alta):");
-            Prioridad = (Prioridad)Enum.Parse(typeof(Prioridad), Console.ReadLine(), true);
+            prioridadValida = false;
+            do
+            {
+                try
+                {
+                    Prioridad = (Prioridad)Enum.Parse(typeof(Prioridad), Console.ReadLine(), true);
+                    prioridadValida = true;
+                }
+                catch (Exception ex)
+                {
+                    Console.WriteLine("LA PRIORIDAD DEBE SER Baja/Media/Alta");
+                }
+            } while (!prioridadValida);
             gestor.AgregarNota(FechaLimite, Titulo, Detalles, Prioridad);
             break;
         case 2:
@@ -54,13 +83,3 @@ do
 
 
 } while (opcion != 0);
-
-
-
-;
-gestor.AgregarNota(new DateTime(2026, 7, 20), "Comprar filamento", "PLA negro y blanco para pedidos", Prioridad.Alta);
-gestor.AgregarNota(new DateTime(2026, 7, 22), "Estudiar SQL", "Repasar window functions", Prioridad.Media);
-gestor.AgregarNota(new DateTime(2026, 8, 1), "Renovar dominio", "DuckDNS del homeserver", Prioridad.Baja);
-
-;
-gestor.EliminarNota(1);
