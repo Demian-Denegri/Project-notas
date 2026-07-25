@@ -17,7 +17,7 @@
             this.Titulo = Titulo;
             this.Detalles = Detalles;
             this.Prioridad = Prioridad;
-            this.Completada = false;
+            this.Completado = false;
         }
         //propiedades
         public int Id { get; set; }
@@ -25,7 +25,6 @@
         public string Titulo { get; set; }
         public string Detalles { get; set; }
         public Prioridad Prioridad { get; set; }
-
-        public bool Completada { get; set; }
+        public bool Completado { get; set; }
     }
 }

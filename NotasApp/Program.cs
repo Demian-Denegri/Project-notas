@@ -1,23 +1,18 @@
 ﻿using NotasApp;
 int opcion = 9999, borrar, completar;
 DateTime FechaLimite = DateTime.Now;
-string Titulo, Detalles;
+string Titulo;
+string? Detalles;
 Prioridad Prioridad = Prioridad.Baja;
 bool fechaValida = false, prioridadValida = false;
 
 
 GestorNotas gestor = new GestorNotas();
+
+
 do
 {
-    Console.WriteLine("----------------");
-    Console.WriteLine("1. Agregar Nota");
-    Console.WriteLine("2. Lista Notas");
-    Console.WriteLine("3. Completar nota");
-    Console.WriteLine("4. Eliminar nota");
-    Console.WriteLine("0. Salir");
-    Console.WriteLine("----------------");
-    opcion = Convert.ToInt16(Console.ReadLine());
-
+    opcion = gestor.PedirOpcion();
     switch (opcion)
     {
         case 1:
