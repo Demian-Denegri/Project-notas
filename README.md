@@ -29,6 +29,8 @@ Fase 2 — Persistencia y organización
  Migración a SQL Server con stored procedures (reemplazando la lista en memoria).
  Categorías / listas personalizadas para agrupar notas (como las "listas" de Any.do).
  Subtareas dentro de una nota.
+
+ 
 Fase 3 — Funciones "premium" gratis
 
 Funciones que en Any.do están detrás de un plan pago, acá disponibles sin restricción:
