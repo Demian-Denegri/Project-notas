@@ -12,21 +12,25 @@ El desarrollo está pensado en fases, para ir sumando complejidad a medida que s
 
 ✅ Estado actual — v1 (consola, en memoria)
 
-Clase Nota con: Id, Título, Detalles, Fecha límite, Prioridad (enum: Baja/Media/Alta) y estado (Completada).
-Clase GestorNotas con operaciones CRUD completas:
-Agregar nota
-Listar notas
-Completar nota
-Eliminar nota
-Menú interactivo por consola (do-while + switch).
-Persistencia en memoria (List<Nota>) — se pierde al cerrar el programa.
+✅ Clase Nota con: Id, Título, Detalles, Fecha límite, Prioridad (enum: Baja/Media/Alta) y estado (Completada).
+✅ Clase GestorNotas con operaciones CRUD completas:
+✅ Agregar nota
+✅ Listar notas
+✅ Completar nota
+✅ Eliminar nota
+✅ Menú interactivo por consola (do-while + switch).
+✅ Persistencia en memoria (List<Nota>) — se pierde al cerrar el programa.
 
 Roadmap — funciones planeadas
 
 Fase 2 — Persistencia y organización
 
  Guardado en archivo local (.json o .txt) para no perder los datos al cerrar.
+ 
+ ✅ Migración a SQL Server
+ 
  Migración a SQL Server con stored procedures (reemplazando la lista en memoria).
+ 
  Categorías / listas personalizadas para agrupar notas (como las "listas" de Any.do).
  Subtareas dentro de una nota.
 
