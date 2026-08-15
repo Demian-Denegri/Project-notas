@@ -13,12 +13,19 @@ El desarrollo está pensado en fases, para ir sumando complejidad a medida que s
 ✅ Estado actual — v1 (consola, en memoria)
 
 ✅ Clase Nota con: Id, Título, Detalles, Fecha límite, Prioridad (enum: Baja/Media/Alta) y estado (Completada).
+
 ✅ Clase GestorNotas con operaciones CRUD completas:
+
 ✅ Agregar nota
+
 ✅ Listar notas
+
 ✅ Completar nota
+
 ✅ Eliminar nota
+
 ✅ Menú interactivo por consola (do-while + switch).
+
 ✅ Persistencia en memoria (List<Nota>) — se pierde al cerrar el programa.
 
 Roadmap — funciones planeadas
